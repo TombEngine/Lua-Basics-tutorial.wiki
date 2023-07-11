@@ -3,7 +3,7 @@ _By Kubsy_
 
 For lua tutorials changelogs, please read: https://www.tombraiderforums.com/showpost.php?p=8368750&postcount=6
 
-For Squidshire's TEN documentation and API: https://lwmte.github.io
+For Squidshire's TEN documentation and API: https://tombengine.github.io/
 
 Note: if you notice any errors (grammar, code mistakes etc) or you have any suggestions to improve the tutorial, let me know on TombRaiderForums: https://www.tombraiderforums.com/member.php?u=59950 and I will amend the tutorial when I have time. :)
 
